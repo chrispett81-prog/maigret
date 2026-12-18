@@ -2,6 +2,7 @@
 
 <div align="center">
   <div>
+
     <a href="https://pypi.org/project/maigret/">
         <img alt="PyPI version badge for Maigret" src="https://img.shields.io/pypi/v/maigret?style=flat-square" />
     </a>
