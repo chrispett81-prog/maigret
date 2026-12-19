@@ -1,4 +1,4 @@
-name: Package exe with PyInstaller - Windows
+.concurrency: name: Package exe with PyInstaller - Windows
 
 on:
   push:
